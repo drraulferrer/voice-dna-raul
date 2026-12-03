@@ -1,5 +1,5 @@
 ---
-name: Voice DNA Raúl Ferrer-Peña
+name: voice-dna-raul
 description: >-
   Usar siempre que haya que redactar, revisar o reescribir cualquier contenido
   en nombre de Raúl Ferrer-Peña (artículos, blog, docencia, entrevistas,
