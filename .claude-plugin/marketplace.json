@@ -1,0 +1,15 @@
+{
+  "name": "voice-dna-raul",
+  "owner": { "name": "drraulferrer" },
+  "description": "Skill transversal Voice DNA de Raúl Ferrer-Peña, versión 1.3, con el relleno léxico del corpus del blog Fisioenap.",
+  "plugins": [
+    {
+      "name": "voice-dna-raul",
+      "source": "./",
+      "description": "Skill transversal de voz de Raúl Ferrer-Peña. Versión 1.3, del 28 de noviembre de 2026.",
+      "skills": [
+        "./skills/voice-dna-raul"
+      ]
+    }
+  ]
+}
