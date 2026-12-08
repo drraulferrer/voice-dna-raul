@@ -1,6 +1,6 @@
 # Voice DNA de Raúl Ferrer-Peña
 
-Skill transversal de voz. Versión 1.3, del 28 de noviembre de 2026.
+Skill transversal de voz. Versión 1.4, del 8 de diciembre de 2026.
 
 No pertenece al proyecto Educación en Dolor. Sirve para cualquier texto escrito en nombre de Raúl: artículos, blog, docencia, informes, redes y correos.
 
